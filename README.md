@@ -1,6 +1,6 @@
 # Thirukkural API · திருக்குறள்
 
-[Live API](https://thirukkural-api-psi.vercel.app) · [Get a random kural](https://thirukkural-api-psi.vercel.app/random)
+[Interactive demo](https://thirukkural-api-psi.vercel.app/demo) · [Live API](https://thirukkural-api-psi.vercel.app) · [Get a random kural](https://thirukkural-api-psi.vercel.app/random)
 
 A free JSON API for all 1,330 couplets of the Thirukkural. Look up a kural by number, explore a chapter, or let the API pick one at random.
 
@@ -8,7 +8,7 @@ A free JSON API for all 1,330 couplets of the Thirukkural. Look up a kural by nu
 
 I built the original version before AI coding assistants became commonplace. I was learning web development and wanted to show a random Thirukkural on a website. I couldn't find an API I could use, so I decided to build one and make it free for anyone who wanted the same thing.
 
-I found [tk120404/thirukkural](https://github.com/tk120404/thirukkural) on GitHub, which had the entire collection in JSON. I went through all 1,330 entries by hand, adapting them for the original database. Then I built a few endpoints around that edited collection and used the API myself to make a [small web demo](public/index.html).
+I found [tk120404/thirukkural](https://github.com/tk120404/thirukkural) on GitHub, which had the entire collection in JSON. I went through all 1,330 entries by hand, adapting them for the original database. Then I built a few endpoints around that edited collection and used the API myself to make a [small web demo](https://thirukkural-api-psi.vercel.app/demo).
 
 ## Try it
 
