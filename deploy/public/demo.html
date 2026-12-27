@@ -10,49 +10,436 @@
     <link rel="icon" href="https://raw.githubusercontent.com/pauldedward/thirukkural-API/aa34b62b3d0b29ccea516d9520e6cf8ec182c322/public/images/valluvar.png" type="image/png">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=KoHo:wght@200;300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
-    <style>*{box-sizing:border-box}
-html{scroll-padding-top:78px;scroll-behavior:smooth}
-body{margin:0;color:#173e34;background:#fffdf4;font:500 18px/1.55 KoHo,system-ui,sans-serif;--green:#10533f;--gold:#ffda86;--tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 160 80'%3E%3Cg fill='%23ffffff' fill-opacity='0.16'%3E%3Cpolygon points='0 10 0 0 10 0'/%3E%3Cpolygon points='0 40 0 30 10 30'/%3E%3Cpolygon points='0 30 0 20 10 20'/%3E%3Cpolygon points='0 70 0 60 10 60'/%3E%3Cpolygon points='0 80 0 70 10 70'/%3E%3Cpolygon points='50 80 50 70 60 70'/%3E%3Cpolygon points='10 20 10 10 20 10'/%3E%3Cpolygon points='10 40 10 30 20 30'/%3E%3Cpolygon points='20 10 20 0 30 0'/%3E%3Cpolygon points='10 10 10 0 20 0'/%3E%3Cpolygon points='30 20 30 10 40 10'/%3E%3Cpolygon points='20 20 20 40 40 20'/%3E%3Cpolygon points='40 10 40 0 50 0'/%3E%3Cpolygon points='40 20 40 10 50 10'/%3E%3Cpolygon points='40 40 40 30 50 30'/%3E%3Cpolygon points='30 40 30 30 40 30'/%3E%3Cpolygon points='40 60 40 50 50 50'/%3E%3Cpolygon points='50 30 50 20 60 20'/%3E%3Cpolygon points='40 60 40 80 60 60'/%3E%3Cpolygon points='50 40 50 60 70 40'/%3E%3Cpolygon points='60 0 60 20 80 0'/%3E%3Cpolygon points='70 30 70 20 80 20'/%3E%3Cpolygon points='70 40 70 30 80 30'/%3E%3Cpolygon points='60 60 60 80 80 60'/%3E%3Cpolygon points='80 10 80 0 90 0'/%3E%3Cpolygon points='70 40 70 60 90 40'/%3E%3Cpolygon points='80 60 80 50 90 50'/%3E%3Cpolygon points='60 30 60 20 70 20'/%3E%3Cpolygon points='80 70 80 80 90 80 100 70'/%3E%3Cpolygon points='80 10 80 40 110 10'/%3E%3Cpolygon points='110 40 110 30 120 30'/%3E%3Cpolygon points='90 40 90 70 120 40'/%3E%3Cpolygon points='10 50 10 80 40 50'/%3E%3Cpolygon points='110 60 110 50 120 50'/%3E%3Cpolygon points='100 60 100 80 120 60'/%3E%3Cpolygon points='110 0 110 20 130 0'/%3E%3Cpolygon points='120 30 120 20 130 20'/%3E%3Cpolygon points='130 10 130 0 140 0'/%3E%3Cpolygon points='130 30 130 20 140 20'/%3E%3Cpolygon points='120 40 120 30 130 30'/%3E%3Cpolygon points='130 50 130 40 140 40'/%3E%3Cpolygon points='120 50 120 70 140 50'/%3E%3Cpolygon points='110 70 110 80 130 80 140 70'/%3E%3Cpolygon points='140 10 140 0 150 0'/%3E%3Cpolygon points='140 20 140 10 150 10'/%3E%3Cpolygon points='140 40 140 30 150 30'/%3E%3Cpolygon points='140 50 140 40 150 40'/%3E%3Cpolygon points='140 70 140 60 150 60'/%3E%3Cpolygon points='150 20 150 40 160 30 160 20'/%3E%3Cpolygon points='150 60 150 50 160 50'/%3E%3Cpolygon points='140 70 140 80 150 80 160 70'/%3E%3C/g%3E%3C/svg%3E")}
-a{color:inherit;text-underline-offset:4px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid #da803a;outline-offset:4px}
-header{position:sticky;top:0;z-index:2}
-header,footer{color:#fffdf4;background:var(--green);background-image:linear-gradient(#10533ff5,#10533ff5),var(--tile)}
-nav,footer>div{display:flex;align-items:center;justify-content:space-between;max-width:1120px;margin:auto;padding:18px 5%}
-.logo{font:700 18px Merriweather,Georgia,serif;margin:0;color:var(--gold)}
-ul,#icon-section,.actions{display:flex;align-items:center;gap:clamp(14px,3vw,36px);list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;font-size:16px;font-weight:600}
-nav a:hover,footer a:hover{color:var(--gold);text-decoration:underline}
-main,#try{background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 800 800'%3E%3Cg fill='none' stroke='%23e7efdb' stroke-width='1'%3E%3Cpath d='M769 229L1037 260.9M927 880L731 737 520 660 309 538 40 599 295 764 126.5 879.5 40 599-197 493 102 382-31 229 126.5 79.5-69-63'/%3E%3Cpath d='M-31 229L237 261 390 382 603 493 308.5 537.5 101.5 381.5M370 905L295 764'/%3E%3Cpath d='M520 660L578 842 731 737 840 599 603 493 520 660 295 764 309 538 390 382 539 269 769 229 577.5 41.5 370 105 295 -36 126.5 79.5 237 261 102 382 40 599 -69 737 127 880'/%3E%3Cpath d='M520-140L578.5 42.5 731-63M603 493L539 269 237 261 370 105M902 382L539 269M390 382L102 382'/%3E%3Cpath d='M-222 42L126.5 79.5 370 105 539 269 577.5 41.5 927 80 769 229 902 382 603 493 731 737M295-36L577.5 41.5M578 842L295 764M40-201L127 80M102 382L-261 269'/%3E%3C/g%3E%3Cg fill='%23d1e1c8'%3E%3Ccircle cx='769' cy='229' r='5'/%3E%3Ccircle cx='539' cy='269' r='5'/%3E%3Ccircle cx='603' cy='493' r='5'/%3E%3Ccircle cx='731' cy='737' r='5'/%3E%3Ccircle cx='520' cy='660' r='5'/%3E%3Ccircle cx='309' cy='538' r='5'/%3E%3Ccircle cx='295' cy='764' r='5'/%3E%3Ccircle cx='40' cy='599' r='5'/%3E%3Ccircle cx='102' cy='382' r='5'/%3E%3Ccircle cx='127' cy='80' r='5'/%3E%3Ccircle cx='370' cy='105' r='5'/%3E%3Ccircle cx='578' cy='42' r='5'/%3E%3Ccircle cx='237' cy='261' r='5'/%3E%3Ccircle cx='390' cy='382' r='5'/%3E%3C/g%3E%3C/svg%3E");text-align:center;padding:clamp(40px,6vw,84px) 6%}
-h1,h2,h3{font-family:Merriweather,Georgia,serif;line-height:1.25;color:var(--green);margin:0}
-h1{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em}
-h2{font-size:clamp(26px,3vw,38px)}
-main p{max-width:540px;margin:16px auto}
-img{width:clamp(140px,18vw,216px);display:block;margin:0 auto 22px}
-.actions{justify-content:center;margin:26px auto;flex-wrap:wrap}
-button,.cta{background:var(--green);color:white;padding:12px 24px;border:0;border-radius:8px;font:600 17px KoHo,sans-serif;cursor:pointer;text-decoration:none}
-button:hover,.cta:hover{background:#237055}
-small,footer p{font-size:15px}
-#docs{padding:56px 6%;background:#d5f3ea;background-image:linear-gradient(#d5f3ead9,#d5f3ead9),var(--tile)}
-.wrap,#try>div{max-width:900px;margin:auto}
-code,.routes a{font:15px/1.6 monospace;overflow-wrap:anywhere}
-.routes{border-top:1px solid #98c9ba;margin-top:28px}
-article{padding:18px 0;border-bottom:1px solid #98c9ba;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
-article a{color:#075c48}
-article a:before{content:'GET';font:bold 12px monospace;margin-right:12px;color:#365d4e;display:inline-block}
-#try .input-group{display:flex;gap:10px;max-width:640px;margin:24px auto}
-input{min-width:0;flex:1;padding:12px;border:1px solid #699987;border-radius:8px;font:inherit;background:white}
-#try .result{padding:24px;background:#fffaf0;border-left:4px solid #d99c39;text-align:left;max-width:640px;line-height:1.9;box-shadow:0 3px 16px #21462e12}
-.result p{margin:0}
-footer>div{padding-block:32px}
-footer h3{color:var(--gold);font-size:19px}
-footer p{margin:0}
-#icon-section{flex-wrap:wrap;justify-content:center}
-#icon-section a{padding:8px 0;font-weight:600}
-@media(max-width:760px){nav,footer>div{flex-direction:column;gap:10px;padding:12px}html{scroll-padding-top:90px}article{grid-template-columns:1fr}#try .input-group{flex-direction:column}footer>div{padding:26px 12px}#icon-section{font-size:16px}body{font-size:17px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
-</head><body>
-<header>
+    <style>/* font-family: 'KoHo', sans-serif;
+font-family: 'Merriweather', serif; */
+:root {
+    --forest-green-traditional: rgba(2, 85, 29, 0.973);
+    --dark-green-x-11: #006400ff;
+    --pakistan-green: #007200ff;
+    --ao-english: #008000ff;
+    --yellow-green-color-wheel: #38b000ff;
+    --sheen-green: #70e000ff;
+    --green-lizard: #9ef01add;
+    --electric-lime: #ccff33ff;
+
+    --clr-primary:rgba(61, 250, 86,1);
+    --clr-contrast: #9bf8e4;
+}
+
+body {
+    font-family: "KoHo", sans-serif;
+    margin: 0%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 800 800'%3E%3Cg fill='none' stroke='%23c3ffb8' stroke-width='1'%3E%3Cpath d='M769 229L1037 260.9M927 880L731 737 520 660 309 538 40 599 295 764 126.5 879.5 40 599-197 493 102 382-31 229 126.5 79.5-69-63'/%3E%3Cpath d='M-31 229L237 261 390 382 603 493 308.5 537.5 101.5 381.5M370 905L295 764'/%3E%3Cpath d='M520 660L578 842 731 737 840 599 603 493 520 660 295 764 309 538 390 382 539 269 769 229 577.5 41.5 370 105 295 -36 126.5 79.5 237 261 102 382 40 599 -69 737 127 880'/%3E%3Cpath d='M520-140L578.5 42.5 731-63M603 493L539 269 237 261 370 105M902 382L539 269M390 382L102 382'/%3E%3Cpath d='M-222 42L126.5 79.5 370 105 539 269 577.5 41.5 927 80 769 229 902 382 603 493 731 737M295-36L577.5 41.5M578 842L295 764M40-201L127 80M102 382L-261 269'/%3E%3C/g%3E%3Cg fill='%239df086'%3E%3Ccircle cx='769' cy='229' r='5'/%3E%3Ccircle cx='539' cy='269' r='5'/%3E%3Ccircle cx='603' cy='493' r='5'/%3E%3Ccircle cx='731' cy='737' r='5'/%3E%3Ccircle cx='520' cy='660' r='5'/%3E%3Ccircle cx='309' cy='538' r='5'/%3E%3Ccircle cx='295' cy='764' r='5'/%3E%3Ccircle cx='40' cy='599' r='5'/%3E%3Ccircle cx='102' cy='382' r='5'/%3E%3Ccircle cx='127' cy='80' r='5'/%3E%3Ccircle cx='370' cy='105' r='5'/%3E%3Ccircle cx='578' cy='42' r='5'/%3E%3Ccircle cx='237' cy='261' r='5'/%3E%3Ccircle cx='390' cy='382' r='5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* navbar styling */
+
+header {
+    position: sticky;
+    top: 0%;
+    left: 0%;
+}
+
+.navbar {
+    display: flex;
+    min-width: 100%;
+    min-height: 8vh;
+    background-color: var(--clr-primary);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 160 80'%3E%3Cg fill='%23ffffff' fill-opacity='0.16'%3E%3Cpolygon points='0 10 0 0 10 0'/%3E%3Cpolygon points='0 40 0 30 10 30'/%3E%3Cpolygon points='0 30 0 20 10 20'/%3E%3Cpolygon points='0 70 0 60 10 60'/%3E%3Cpolygon points='0 80 0 70 10 70'/%3E%3Cpolygon points='50 80 50 70 60 70'/%3E%3Cpolygon points='10 20 10 10 20 10'/%3E%3Cpolygon points='10 40 10 30 20 30'/%3E%3Cpolygon points='20 10 20 0 30 0'/%3E%3Cpolygon points='10 10 10 0 20 0'/%3E%3Cpolygon points='30 20 30 10 40 10'/%3E%3Cpolygon points='20 20 20 40 40 20'/%3E%3Cpolygon points='40 10 40 0 50 0'/%3E%3Cpolygon points='40 20 40 10 50 10'/%3E%3Cpolygon points='40 40 40 30 50 30'/%3E%3Cpolygon points='30 40 30 30 40 30'/%3E%3Cpolygon points='40 60 40 50 50 50'/%3E%3Cpolygon points='50 30 50 20 60 20'/%3E%3Cpolygon points='40 60 40 80 60 60'/%3E%3Cpolygon points='50 40 50 60 70 40'/%3E%3Cpolygon points='60 0 60 20 80 0'/%3E%3Cpolygon points='70 30 70 20 80 20'/%3E%3Cpolygon points='70 40 70 30 80 30'/%3E%3Cpolygon points='60 60 60 80 80 60'/%3E%3Cpolygon points='80 10 80 0 90 0'/%3E%3Cpolygon points='70 40 70 60 90 40'/%3E%3Cpolygon points='80 60 80 50 90 50'/%3E%3Cpolygon points='60 30 60 20 70 20'/%3E%3Cpolygon points='80 70 80 80 90 80 100 70'/%3E%3Cpolygon points='80 10 80 40 110 10'/%3E%3Cpolygon points='110 40 110 30 120 30'/%3E%3Cpolygon points='90 40 90 70 120 40'/%3E%3Cpolygon points='10 50 10 80 40 50'/%3E%3Cpolygon points='110 60 110 50 120 50'/%3E%3Cpolygon points='100 60 100 80 120 60'/%3E%3Cpolygon points='110 0 110 20 130 0'/%3E%3Cpolygon points='120 30 120 20 130 20'/%3E%3Cpolygon points='130 10 130 0 140 0'/%3E%3Cpolygon points='130 30 130 20 140 20'/%3E%3Cpolygon points='120 40 120 30 130 30'/%3E%3Cpolygon points='130 50 130 40 140 40'/%3E%3Cpolygon points='120 50 120 70 140 50'/%3E%3Cpolygon points='110 70 110 80 130 80 140 70'/%3E%3Cpolygon points='140 10 140 0 150 0'/%3E%3Cpolygon points='140 20 140 10 150 10'/%3E%3Cpolygon points='140 40 140 30 150 30'/%3E%3Cpolygon points='140 50 140 40 150 40'/%3E%3Cpolygon points='140 70 140 60 150 60'/%3E%3Cpolygon points='150 20 150 40 160 30 160 20'/%3E%3Cpolygon points='150 60 150 50 160 50'/%3E%3Cpolygon points='140 70 140 80 150 80 160 70'/%3E%3C/g%3E%3C/svg%3E");
+    color: var(--forest-green-traditional);
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 1.2rem;
+    margin: .5rem  0;
+    letter-spacing: 0.125rem;
+    font-weight: 600;
+    white-space: nowrap;
+    user-select: none;
+    text-transform: uppercase;
+}
+
+.nav-links{
+    display: flex;
+    min-width: 60%;
+    margin: .5rem 0;
+    justify-content: space-evenly;
+    list-style: none;
+    box-shadow: none;
+}
+
+.shadow {
+    box-shadow: 0 0 5px .001px var(--forest-green-traditional);
+}
+
+
+
+.nav-link {
+    font-size: 1.125rem;
+    letter-spacing: 0.125rem;
+    white-space: nowrap;
+    
+}
+
+
+
+.nav-links a {
+    text-decoration: none;
+    padding: 0.5rem;
+    color: inherit;
+    font-weight: 600;
+}
+
+.nav-links .nav-link.active-link {
+    color:rgba(15, 9, 100, 0.979);
+    font-weight: 400;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.navbar .burger {
+    display: flex;
+    flex-direction: column;
+    height: 1.25rem;
+    width: 2rem;
+    justify-content: space-between;
+    align-items: center;
+    display: none;
+    cursor: pointer;
+   
+}
+
+.burger span {
+    height: 20%;
+    width: 100%;
+    border-radius: .125rem;
+    background-color: var(--forest-green-traditional);
+}
+
+/* main styling */
+
+main {
+    min-height: 92vh;
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+}
+
+.title {
+    font-size: 3rem;
+    margin: 2rem;
+    color: var(--forest-green-traditional);
+    font-weight: 200;
+}
+
+main p {
+    width:80%;
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+main a {
+    text-decoration: none;
+    color: var(--forest-green-traditional);
+}
+
+main a:hover {
+    opacity: 0.7;
+}
+
+/* documentation styling */
+
+.documentation {
+    min-height: 92vh;
+    background-color: #6df2f0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 160 80'%3E%3Cg fill='%23ffffff' fill-opacity='0.16'%3E%3Cpolygon points='0 10 0 0 10 0'/%3E%3Cpolygon points='0 40 0 30 10 30'/%3E%3Cpolygon points='0 30 0 20 10 20'/%3E%3Cpolygon points='0 70 0 60 10 60'/%3E%3Cpolygon points='0 80 0 70 10 70'/%3E%3Cpolygon points='50 80 50 70 60 70'/%3E%3Cpolygon points='10 20 10 10 20 10'/%3E%3Cpolygon points='10 40 10 30 20 30'/%3E%3Cpolygon points='20 10 20 0 30 0'/%3E%3Cpolygon points='10 10 10 0 20 0'/%3E%3Cpolygon points='30 20 30 10 40 10'/%3E%3Cpolygon points='20 20 20 40 40 20'/%3E%3Cpolygon points='40 10 40 0 50 0'/%3E%3Cpolygon points='40 20 40 10 50 10'/%3E%3Cpolygon points='40 40 40 30 50 30'/%3E%3Cpolygon points='30 40 30 30 40 30'/%3E%3Cpolygon points='40 60 40 50 50 50'/%3E%3Cpolygon points='50 30 50 20 60 20'/%3E%3Cpolygon points='40 60 40 80 60 60'/%3E%3Cpolygon points='50 40 50 60 70 40'/%3E%3Cpolygon points='60 0 60 20 80 0'/%3E%3Cpolygon points='70 30 70 20 80 20'/%3E%3Cpolygon points='70 40 70 30 80 30'/%3E%3Cpolygon points='60 60 60 80 80 60'/%3E%3Cpolygon points='80 10 80 0 90 0'/%3E%3Cpolygon points='70 40 70 60 90 40'/%3E%3Cpolygon points='80 60 80 50 90 50'/%3E%3Cpolygon points='60 30 60 20 70 20'/%3E%3Cpolygon points='80 70 80 80 90 80 100 70'/%3E%3Cpolygon points='80 10 80 40 110 10'/%3E%3Cpolygon points='110 40 110 30 120 30'/%3E%3Cpolygon points='90 40 90 70 120 40'/%3E%3Cpolygon points='10 50 10 80 40 50'/%3E%3Cpolygon points='110 60 110 50 120 50'/%3E%3Cpolygon points='100 60 100 80 120 60'/%3E%3Cpolygon points='110 0 110 20 130 0'/%3E%3Cpolygon points='120 30 120 20 130 20'/%3E%3Cpolygon points='130 10 130 0 140 0'/%3E%3Cpolygon points='130 30 130 20 140 20'/%3E%3Cpolygon points='120 40 120 30 130 30'/%3E%3Cpolygon points='130 50 130 40 140 40'/%3E%3Cpolygon points='120 50 120 70 140 50'/%3E%3Cpolygon points='110 70 110 80 130 80 140 70'/%3E%3Cpolygon points='140 10 140 0 150 0'/%3E%3Cpolygon points='140 20 140 10 150 10'/%3E%3Cpolygon points='140 40 140 30 150 30'/%3E%3Cpolygon points='140 50 140 40 150 40'/%3E%3Cpolygon points='140 70 140 60 150 60'/%3E%3Cpolygon points='150 20 150 40 160 30 160 20'/%3E%3Cpolygon points='150 60 150 50 160 50'/%3E%3Cpolygon points='140 70 140 80 150 80 160 70'/%3E%3C/g%3E%3C/svg%3E");
+    box-shadow: 0 0 5px .001px var(--forest-green-traditional);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.documentation-methods {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.documentation-title {
+    font-size: 2rem;
+    color: var(--forest-green-traditional);
+    font-weight: 400;
+    margin: 1.5rem 0;
+}
+
+.documentation strong {
+    color: var(--forest-green-traditional);
+    font-size: 1.125rem;
+}
+.documentation h4 {
+    color: var(--forest-green-traditional);
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.documentation a {
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--forest-green-traditional);
+}
+
+
+.documentation p,li {
+    line-height: 1.3;
+}
+.documentation a:hover {
+    opacity: 0.7;
+}
+
+.doc-method-group {
+    width: 90%;
+}
+
+/* try it out styling */
+.try-it-out {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.try-it-out-title {
+    color: var(--forest-green-traditional);
+    font-size: 2rem;
+    font-weight: 400;
+    width: 90%;
+    text-align:left;
+}
+
+.try-it-out .input-group {
+    width: 90%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.try-it-out input{
+    border: none;
+    border-bottom: 1px solid var(--forest-green-traditional);
+    font-size: 1rem;
+    padding: .25rem;
+    width: 75%;
+    margin-right: .5rem;
+}
+
+.try-it-out button {
+    font-size: 1rem;
+    padding: .125rem;
+    border: 1px solid var(--forest-green-traditional);
+    border-radius: .125rem;
+    padding: .25rem 1rem;
+    background-color:#6df2f0;
+    color: var(--forest-green-traditional);
+    margin-left: .5rem;
+}
+
+.try-it-out button:hover{
+    opacity: 0.9;
+}
+
+.try-it-out button:active{
+    opacity: 0.7;
+}
+
+
+.try-it-out .result {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 1.5rem 0;
+    text-align: left;
+    width: 90%;
+    font-size: 1.25rem;
+    color: var(--forest-green-traditional);
+}
+
+.result p {
+    margin: 0;
+}
+
+.try-it-out-note {
+    color: var(--forest-green-traditional);
+    width: 90%;
+    text-align: center;
+    font-weight: 500;
+}
+/* social styling */
+
+footer {
+    background-color: var(--clr-primary);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 160 80'%3E%3Cg fill='%23ffffff' fill-opacity='0.16'%3E%3Cpolygon points='0 10 0 0 10 0'/%3E%3Cpolygon points='0 40 0 30 10 30'/%3E%3Cpolygon points='0 30 0 20 10 20'/%3E%3Cpolygon points='0 70 0 60 10 60'/%3E%3Cpolygon points='0 80 0 70 10 70'/%3E%3Cpolygon points='50 80 50 70 60 70'/%3E%3Cpolygon points='10 20 10 10 20 10'/%3E%3Cpolygon points='10 40 10 30 20 30'/%3E%3Cpolygon points='20 10 20 0 30 0'/%3E%3Cpolygon points='10 10 10 0 20 0'/%3E%3Cpolygon points='30 20 30 10 40 10'/%3E%3Cpolygon points='20 20 20 40 40 20'/%3E%3Cpolygon points='40 10 40 0 50 0'/%3E%3Cpolygon points='40 20 40 10 50 10'/%3E%3Cpolygon points='40 40 40 30 50 30'/%3E%3Cpolygon points='30 40 30 30 40 30'/%3E%3Cpolygon points='40 60 40 50 50 50'/%3E%3Cpolygon points='50 30 50 20 60 20'/%3E%3Cpolygon points='40 60 40 80 60 60'/%3E%3Cpolygon points='50 40 50 60 70 40'/%3E%3Cpolygon points='60 0 60 20 80 0'/%3E%3Cpolygon points='70 30 70 20 80 20'/%3E%3Cpolygon points='70 40 70 30 80 30'/%3E%3Cpolygon points='60 60 60 80 80 60'/%3E%3Cpolygon points='80 10 80 0 90 0'/%3E%3Cpolygon points='70 40 70 60 90 40'/%3E%3Cpolygon points='80 60 80 50 90 50'/%3E%3Cpolygon points='60 30 60 20 70 20'/%3E%3Cpolygon points='80 70 80 80 90 80 100 70'/%3E%3Cpolygon points='80 10 80 40 110 10'/%3E%3Cpolygon points='110 40 110 30 120 30'/%3E%3Cpolygon points='90 40 90 70 120 40'/%3E%3Cpolygon points='10 50 10 80 40 50'/%3E%3Cpolygon points='110 60 110 50 120 50'/%3E%3Cpolygon points='100 60 100 80 120 60'/%3E%3Cpolygon points='110 0 110 20 130 0'/%3E%3Cpolygon points='120 30 120 20 130 20'/%3E%3Cpolygon points='130 10 130 0 140 0'/%3E%3Cpolygon points='130 30 130 20 140 20'/%3E%3Cpolygon points='120 40 120 30 130 30'/%3E%3Cpolygon points='130 50 130 40 140 40'/%3E%3Cpolygon points='120 50 120 70 140 50'/%3E%3Cpolygon points='110 70 110 80 130 80 140 70'/%3E%3Cpolygon points='140 10 140 0 150 0'/%3E%3Cpolygon points='140 20 140 10 150 10'/%3E%3Cpolygon points='140 40 140 30 150 30'/%3E%3Cpolygon points='140 50 140 40 150 40'/%3E%3Cpolygon points='140 70 140 60 150 60'/%3E%3Cpolygon points='150 20 150 40 160 30 160 20'/%3E%3Cpolygon points='150 60 150 50 160 50'/%3E%3Cpolygon points='140 70 140 80 150 80 160 70'/%3E%3C/g%3E%3C/svg%3E");
+    box-shadow: 0 0 5px .001px var(--forest-green-traditional);
+}
+.social {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;   
+}
+
+.social h3{
+    font-size: 1.5rem;
+    margin: .5rem;
+    color: var(--forest-green-traditional);
+}
+
+.social i {
+    color: var(--forest-green-traditional);
+    font-size: 1.25rem;
+    margin: 0 .25rem;
+}
+
+.social i:hover{
+    opacity: .7;
+}
+
+footer p {
+    text-align: center;
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--forest-green-traditional);
+    margin: 0;
+    width: 100%;
+    padding-bottom: 1rem;
+}
+
+@media  screen and (max-width : 900px) {
+
+    .nav-links {
+        min-width: 55%;
+    }
+ 
+}
+
+@media  screen and (max-width : 850px) {
+
+    .nav-links {
+        min-width: 50%;
+    }
+ 
+}
+
+@media  screen and (max-width : 800px) {
+
+    .nav-links {
+        min-width: 45%;
+    }
+ 
+}
+
+
+@media  screen and (max-width : 700px) {
+
+    .navbar {
+        justify-content: space-between;
+    }
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0%;
+        min-width: 100%;
+        padding: 0%;
+        flex-direction: column;
+        background-color: var(--clr-primary);
+        margin-top: 0%;
+        transform: translateY(-100%);
+        z-index: -1;
+        padding-top: .5rem;
+        transition: all .2s;
+        opacity: 0;
+    }
+
+    .nav-links .nav-link {
+        padding-bottom: 1rem;
+        padding-left: 1rem;
+    }
+
+    .navbar p.logo {
+        margin-left: 1rem;
+    }
+
+    .navbar .burger {
+        display: flex;
+        margin-right: 1rem;
+    }
+
+
+    .active {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .burger .bg-line {
+        transition: all .2s;
+    }
+    .cross.burger-line1{
+        transform: rotateZ(45deg) translateX(35%);
+    }
+
+    .cross.burger-line2{
+        opacity: 0;
+    }
+    
+    .cross.burger-line3{
+        transform: rotateZ(-45deg) translateX(35%);
+    } 
+
+    main .title {
+        font-size: 2.5rem;
+    } 
+
+    main p {
+        font-size: 1rem;
+    }
+
+    .try-it-out input {
+        width: 60%;
+    }
+    .try-it-out input, .try-it-out button {
+        font-size: .9rem;
+    }
+    
+    .try-it-out .result {
+       font-size: 1rem;
+    }
+}
+
+
+
+
+
+</style>
+
+    <script src="https://kit.fontawesome.com/0618c6ba29.js" crossorigin="anonymous"></script>
+
+
+
+<style>html{scroll-padding-top:48px;scroll-behavior:smooth} .example,.sample,li{overflow-wrap:anywhere}</style></head>
+<body>
+   <header>
        <nav class="navbar shadow">
            <p class="logo">Ped's Thirukkural</p> 
            <ul class="nav-links">
@@ -60,42 +447,148 @@ footer p{margin:0}
                <li class="nav-link"><a class="scroll" href="#docs">Documentation</a></li>
                <li class="nav-link"><a class="scroll" href="#try">Try it out</a></li>
            </ul>
-           </nav></header>
-<main id="home">
-<picture class="title-image"><img src="https://raw.githubusercontent.com/pauldedward/thirukkural-API/aa34b62b3d0b29ccea516d9520e6cf8ec182c322/public/images/valluvar.png" alt="valluvar"></picture>
-<h1>Thirukkural API</h1>
-<p>Bring a little of Thiruvalluvar’s wisdom to your website. Explore all 1,330 Tamil couplets with a free JSON API.</p>
-<div class="actions"><a class="cta" href="#try">Try it out</a><a href="#docs">Read the documentation ↓</a></div>
-<small>Thirukkural data by <a href="https://github.com/tk120404/thirukkural">tk120404</a></small>
-</main>
-<section id="docs"><div class="wrap">
-<h2>Documentation</h2>
-<p>Start with <code>https://thirukkural-api-psi.vercel.app</code> and append a path below. Open any example to see the JSON response.</p>
-<div class="routes"><article><span>Read a single kural by number</span><a target="_blank" rel="noopener" href="/1">/1</a></article>
-<article><span>Pick a random kural</span><a target="_blank" rel="noopener" href="/random">/random</a></article>
-<article><span>Pick a random kural from a topic</span><a target="_blank" rel="noopener" href="/Araththuppaal">/Araththuppaal</a></article>
-<article><span>Read all ten kurals in the first chapter</span><a target="_blank" rel="noopener" href="/topic/Katavul-Vaazhththu">/topic/Katavul-Vaazhththu</a></article>
-<article><span>Get a range, including both endpoints</span><a target="_blank" rel="noopener" href="/from/20/to/25">/from/20/to/25</a></article>
-<article><span>Choose several kurals in your preferred order</span><a target="_blank" rel="noopener" href="/select/1,40,1330">/select/1,40,1330</a></article></div>
-<p>For topics, use the transliterated names in the <a href="https://github.com/tk120404/thirukkural/blob/master/detail.json">chapter index</a>. Replace spaces with hyphens.</p>
-</div></section>
-<section id="try"><h2>Try it out</h2>
-<p>Enter a number from 1 to 1,330 or leave it blank for a random kural.</p>
-<div class="input-group"><input id="url-text" aria-label="Kural number or API URL" placeholder="e.g. 42 or /random"><button class="submit-button">Get kural</button></div>
-<div class="result" aria-live="polite"><p class="first-line" lang="ta">அகர முதல எழுத்தெல்லாம் ஆதி</p><p class="second-line" lang="ta">பகவன் முதற்றே உலகு.</p></div>
-</section>
-<footer><div><h3>Follow</h3><div id="icon-section"><a href="https://github.com/pauldedward" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a href="https://www.linkedin.com/in/paul-d-edward-a6769b203/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a href="https://twitter.com/PaulDEdward2" target="_blank" rel="noopener noreferrer">Twitter</a>
-<a href="https://www.instagram.com/paul_d_edward/" target="_blank" rel="noopener noreferrer">Instagram</a></div><p>© 2021 Ded Dev</p></div></footer>
-<script>
+           <div class="burger">
+              <span class="burger-line1 bg-line"></span>
+              <span class="burger-line2 bg-line"></span>
+              <span class="burger-line3 bg-line"></span>
+           </div>
+       </nav>
+   </header>
+   
+   <main id="home">
+           <h3 class="title">Get Started</h3>
+           <picture class="title-image"><img src="https://raw.githubusercontent.com/pauldedward/thirukkural-API/aa34b62b3d0b29ccea516d9520e6cf8ec182c322/public/images/valluvar.png" alt="valluvar"></picture>
+           <p>Welcome to Ped's thirukkural API. An API developed for web developers to get thirukkural as response using various methods.</p>
+          <p>Special credits for DB : <a href="https://github.com/tk120404/thirukkural" target="_blank">tk120404</a></p> 
+    </main>
+
+    <div class="documentation" id="docs">
+        <h3 class="documentation-title">Documentation</h3>
+        <div class="note doc-method-group">
+            <h4>Note :</h4>
+            <ul>
+                <li>Replace {base url} with https://thirukkural-api-psi.vercel.app</li>
+                <li>Replace any value inside {} with custom values.</li>
+                <li>API only has GET methods, meaning you cannot post or put vise versa.</li>
+                <li>Check spelling of Topics of thirukkural at <a href="https://github.com/tk120404/thirukkural" target="_blank">tk120404</a></li>
+                <li>Topic names refer to <strong>transliterations</strong> of the thirukkural objects in the above mentioned Database. Check the above mentioned DB to know all the topic names.</li>
+                <li>To know more about thirukkural, visit <a href="https://en.wikipedia.org/wiki/Tirukku%E1%B9%9Fa%E1%B8%B7" target="_blank" rel="noopener noreferrer">Thirukkural wikipedia</a></li>
+            </ul>
+        </div>
+        <div class="documentation-methods">
+            <div class="doc-method-group">
+                <h4 class="method-name">Single kural</h4>
+                <p class="method-description">To get any single kural, just add kural number as a string in query parameter after the base url. Response will be a json object with various fields</p>
+                <p class="syntax"><strong>syntax :</strong> {base url}/{kural number}</p>
+                <p class="example"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/1</p>
+            </div>
+            <div class="doc-method-group">
+                <h4 class="method-name">Random kural</h4>
+                <p class="method-description">To get a random kural, just add the word random in query parameter after the base url. Response will be a json object with various fields</p>
+                <p class="syntax"><strong>syntax :</strong> {base url}/random</p>
+                <p class="example"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/random</p>
+            </div>
+            <div class="doc-method-group">
+                <h4 class="method-name">Random kural from a topic</h4>
+                <p class="method-description">To get a random kural from a particular topic(Athikaaram, Iyal, Paal), just add the name of the topic in query params after the base url. Response will be a json object with various fields</p>
+                <p class="syntax"><strong>syntax :</strong> {base url}/{Topic name}</p>
+                <p class="sample"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/Araththuppaal</p>
+            </div>
+            <div class="doc-method-group">
+                <h4 class="method-name">All from a topic</h4>
+                <p class="method-description">To get all thirukkural from a particular topic, just add "/topic/" and topic name in query params after the base url. Response will be an array of json objects with various fields</p>
+                <p class="example"><strong>syntax :</strong> {base url}/topic/{topic name}</p>
+                <p class="example"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/topic/Araththuppaal</p>
+            </div>
+            <div class="doc-method-group">
+                <h4 class="method-name">From To</h4>
+                <p class="method-description">To get an array of continuous kural, just add "/from/" and the starting number of kural, then "/to/" and the ending number of kural in query params after the base url. Response will be an array of json objects with various fields</p>
+                <p class="example"><strong>syntax :</strong> {base url}/from/{starting number}/to/{ending number}</p>
+                <p class="example"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/from/20/to/25</p>
+            </div>
+            <div class="doc-method-group">
+                <h4 class="method-name">Selective kural</h4>
+                <p class="method-description">To get any number of desired kural, just add "/select/" and then add the  kural numbers you need as an javascript array or as a comma separated string ("2,3,4") in query params after the base url. Response will be an array of json objects with various fields</p>
+                <p class="example"><strong>syntax :</strong> {base url}/select/{kuralNumberArray} or {base url}/select/{kuralNumberString}</p>
+                <p class="example"><strong>sample :</strong> https://thirukkural-api-psi.vercel.app/select/1,40,1330 or "https://thirukkural-api-psi.vercel.app/select/" + kuralNumberArray where kuralNumberArray is an Array.</p>
+            </div>
+        </div>
+    </div>
+    <div id="try" class="try-it-out">
+        <h3 class="try-it-out-title">Try It Out (Single/Random kural only)</h3>
+        <div class="input-group">
+            <input type="text" name="url" id="url-text" aria-label="Kural number or API URL" placeholder="1–1330, random, or an API URL">
+            <button class="submit-button">get kural</button>
+        </div>
+        <div class="result" aria-live="polite">
+            <p class="first-line">Enter a number or leave it blank</p>
+            <p class="second-line">for a random kural.</p>
+        </div> 
+        <p class="try-it-out-note"><strong>Note : </strong>Try other methods in a blank new browser tab.</p>   
+    </div>
+    <footer>
+        <div class="social">
+                <h3 id="social-text">Follow</h3>
+                <div id="icon-section">
+                    <a href="https://github.com/pauldedward" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/paul-d-edward-a6769b203/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/PaulDEdward2" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/paul_d_edward/" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+        </div>
+        <p>copyrights@Ded Dev 2021</p>
+    </footer>
+
+    <script type="text/javascript" >
+const burger = document.querySelector(".burger");
+const navlinks = document.querySelector(".nav-links");
+const navbar = document.querySelector(".navbar");
 const submit = document.querySelector(".submit-button");
 const line1 = document.querySelector(".first-line");
 const line2 = document.querySelector(".second-line");
 const url = document.querySelector("#url-text");
+const burgerLines = document.querySelectorAll(".bg-line");
+const scrollA = document.querySelectorAll(".scroll");
 
-submit.addEventListener('click',reqKural);
-url.addEventListener('keydown',e=>{if(e.key==='Enter' && !submit.disabled) reqKural()});
+
+scrollA.forEach( (aTag) => {
+    
+    aTag.addEventListener("click", () => {
+        
+        if(window.innerWidth <= 700 ) {
+            navlinks.classList.toggle("active");
+            navlinks.classList.toggle("shadow");
+            navbar.classList.toggle("shadow");
+        
+            burgerLines.forEach( (line) => {
+                line.classList.toggle("cross");
+            })
+        } 
+    })
+})
+
+burger.addEventListener("click", () => {
+    navlinks.classList.toggle("active");
+    navlinks.classList.toggle("shadow");
+    navbar.classList.toggle("shadow");
+    
+    burgerLines.forEach( (line) => {
+        line.classList.toggle("cross");
+    })
+})
+
+submit.addEventListener("click", async ()=> {
+    reqKural();
+})
+
+url.addEventListener("keydown", (e)=> {
+
+    const key = e.keyCode;
+    if(key == 13 ) {
+        reqKural();
+    }
+  
+})
 async function reqKural() {
     const input = url.value.trim() || 'random';
     let target;
